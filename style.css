@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #0b0e17;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.game-container {
+  position: relative;
+  width: 480px;
+  height: 640px;
+  border: 2px solid #00f0ff;
+  border-radius: 10px;
+  box-shadow: 0 0 25px rgba(0, 240, 255, 0.3);
+  overflow: hidden;
+  background: radial-gradient(circle at center, #141b2d 0%, #070a12 100%);
+}
+
+canvas {
+  display: block;
+}
+
+.hud {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #00f0ff;
+  text-shadow: 0 0 8px rgba(0, 240, 255, 0.7);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(7, 10, 18, 0.85);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  z-index: 3;
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.overlay h1 {
+  font-size: 36px;
+  color: #00f0ff;
+  margin-bottom: 15px;
+  text-shadow: 0 0 15px #00f0ff;
+}
+
+.overlay p {
+  font-size: 15px;
+  color: #cbd5e1;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+button {
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #070a12;
+  background-color: #00f0ff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.6);
+  transition: transform 0.15s, background-color 0.15s;
+}
+
+button:hover {
+  background-color: #5ce1e6;
+  transform: scale(1.05);
+}

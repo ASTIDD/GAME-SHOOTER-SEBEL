@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Space Shooter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-container">
+    <div class="hud">
+      <div>Skor: <span id="score">0</span></div>
+      <div>Nyawa: <span id="lives">3</span></div>
+    </div>
+
+    <canvas id="gameCanvas" width="480" height="640"></canvas>
+
+    <div id="overlay" class="overlay">
+      <h1 id="overlayTitle">NEON SHOOTER</h1>
+      <p id="overlayDesc">Gunakan Panah Kiri/Kanan (atau A/D) untuk bergerak dan Spasi untuk menembak.</p>
+      <button id="startBtn">Mulai Game</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
